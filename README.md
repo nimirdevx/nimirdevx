@@ -16,7 +16,7 @@
 
 - 🎓 **Education:** B.Tech Computer Science @ Jamia Hamdard University
 - 📍 **Location:** New Delhi, India
-- 💼 **Current Role:** Full-Stack Developer Intern @ Lumiorc
+- 💼 **Current Role:** Full-Stack Developer @ Lumiorc
 - 🔭 **Focus:** Building scalable web applications with modern technologies
 - 💡 **Interests:** Problem Solving, Modern Web Technologies, AI/ML Integration
 - ⚡ **Fun Fact:** I love turning complex problems into elegant solutions
@@ -56,65 +56,22 @@
 
 ---
 
-## 💼 Professional Journey
+## 💼 Experience
 
-<div align="center">
-
-```
-2022 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2025
- │                                              │
- ├── 🎓 Started B.Tech CSE                     │
- │   Jamia Hamdard University                  │
- │                                             │
- ├── 💼 Internship Trainee (2024)              │
- │   Lumiorc (Remote)                          │
- │                                             │
- └── 🚀 Full-Stack Developer Intern (2025)    │
-     Lumiorc (Remote)                          │
-     Currently Building Scalable Apps          │
-```
-
-</div>
-
-**🔥 Current Role:** Full-Stack Developer Intern @ **Lumiorc**
-- 🏗️ Developing scalable web applications using Next.js and Flask
-- 🔐 Implementing secure Firebase Authentication systems
-- 🤝 Contributing to Agile development cycles
-- 📈 Optimizing application performance and user experience
+**Full-Stack Developer @ Lumiorc** *(Apr 2025 – Present)*
+- Building scalable web applications using Next.js, Flask, and Firebase
+- Optimized MongoDB queries reducing response times by ~25%
+- Delivered 3 client-facing modules end-to-end
 
 ---
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="50%">
-<h3>🎯 LumiProject</h3>
-<p><strong>AI-Powered Project Management Platform</strong></p>
-<p>A comprehensive project management solution with AI integration for enhanced productivity and collaboration.</p>
-<p>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
-<img src="https://img.shields.io/badge/Firebase-039BE5?style=flat-square&logo=Firebase&logoColor=white" alt="Firebase">
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
-</p>
-</td>
-<td align="center" width="50%">
-<h3>🎪 EventEase</h3>
-<p><strong>Event Management Web Application</strong></p>
-<p>A modern event management platform that streamlines event planning, registration, and management processes.</p>
-<p>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi" alt="FastAPI">
-<img src="https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-</p>
-</td>
-</tr>
-</table>
-
-</div>
+| Project | Description | Stack |
+|---|---|---|
+| [🔐 CryptoCloud](https://cryptocloud.dev) | Zero-knowledge encrypted cloud storage with AES-256-GCM + RSA-OAEP | Next.js • FastAPI • AWS S3 • MongoDB |
+| [💬 Kizuna](https://kizuna-connect.tech) | Real-time chat app with live presence and typing indicators | Next.js • Firebase • TypeScript • Redux |
+| [🎪 EventEase](https://github.com/nimirdevx/eventease-frontend) | Event management with QR ticketing and CI/CD pipeline | FastAPI • Next.js • Docker • GitHub Actions |
 
 ---
 
@@ -126,20 +83,18 @@
 <br/>
 <div align="center">
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nimirdevx&layout=compact&langs_count=8&theme=tokyonight&border_radius=10"/> 
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://nirzak-streak-stats.vercel.app/?user=nimirdevx&theme=tokyonight&border_radius=10" alt="GitHub Streak"/> </div>
-<br/>
-<div align="center"> 
-<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=nimirdevx&theme=tokyo-night&bg_color=1a1b27&color=9a8fee&line=bb9af7&point=f7768e&area=true&hide_border=true" width="100%"/> -->
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nimirdevx&theme=tokyonight&border_radius=10" />
 </div>
 
+---
 
 ## 🌟 What I'm Up To
 
-- 🔭 Currently working on **AI-powered web applications**
-- 👯 Looking to collaborate on **innovative full-stack projects**
-- 💬 Ask me about **React, Next.js, Python, or Full-Stack Development**
-- 📫 How to reach me: **nimirdevx@gmail.com**
+- 🔭 Currently working on **CryptoCloud** — zero-knowledge encrypted cloud storage
+- 🌱 Exploring **system design** and **cloud infrastructure**
+- 👯 Open to collaborating on **security-focused or full-stack projects**
+- 📫 Reach me: **nimirdevx@gmail.com**
 
 ---
 
@@ -150,7 +105,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/webwithnimir)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nimirdevx@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nimirdevx)
-[![Portfolio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://nimirkhan.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white)](https://nimirkhan.dev)
 
 </div>
 
@@ -163,7 +118,5 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=nimirdevx&color=brightgreen&style=flat-square&label=Profile+Views)
 ![GitHub followers](https://img.shields.io/github/followers/nimirdevx?style=flat-square&color=blue&label=Followers)
 ![GitHub Stars](https://img.shields.io/github/stars/nimirdevx?style=flat-square&color=yellow&label=Stars)
-
-**⭐ If you like my work, consider giving a star to my repositories!**
 
 </div>
