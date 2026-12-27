@@ -36,7 +36,7 @@ I build with Next.js and Python, and I care about systems where reliability and 
 
 - Portfolio and writing: [nimirkhan.dev](https://nimirkhan.dev)
 - LinkedIn: [linkedin.com/in/nimirkhan](https://linkedin.com/in/nimirkhan)
-- LeetCode: [nimirdevx](https://leetcode.com/u/nimirdevx/)
 - Articles: [dev.to](https://dev.to/nimirkhan), [Medium](https://medium.com/@nimirkhan), [Hashnode](https://hashnode.com/@nimirkhan)
 - X: [@nimirdevx](https://x.com/nimirdevx)
 - Email: [nimirdevx@gmail.com](mailto:nimirdevx@gmail.com)
+<!-- - LeetCode: [nimirdevx](https://leetcode.com/u/nimirdevx/) -->
